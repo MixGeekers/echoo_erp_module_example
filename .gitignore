@@ -6,5 +6,4 @@ coverage/
 .contract-types-*/
 .DS_Store
 Thumbs.db
-.claude/*
-!.claude/skills/
+.claude/
